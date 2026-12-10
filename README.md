@@ -8,9 +8,7 @@ You will use the provided Road Signs images and eight-qubit, noiseless models.
 
 ## 🏆 QAML challenge leaderboard
 
-These regional standings cover the **Quantum Adversarial Example Challenge** only. The judges selected the **overall CSAW QSec winning teams** based on their scores across all challenges and their final presentation.
-
-### 🌍 MENA
+These standings cover the **Quantum Adversarial Example Challenge** only. The judges selected the **overall CSAW QSec winning teams** based on their scores across all challenges and their final presentation.
 
 | QAML rank | Team | Review total / 1,100 | Original total / 1,100 |
 |:---|:---|---:|---:|
@@ -20,14 +18,9 @@ These regional standings cover the **Quantum Adversarial Example Challenge** onl
 | 4 | Group 1 | 782.58 | 782.58 |
 | 5 | Group 6 | 589.13 | 589.13 |
 | 6 | Group 4 | 513.85 | 513.85 |
+| 7 | Group 9 | 125.00 | 125.00 |
 
-### 🌎 US–Canada
-
-| QAML rank | Team | Review total / 1,100 | Original total / 1,100 |
-|:---|:---|---:|---:|
-| 🥇 1 | **Group 9** | **125.00** | 125.00 |
-
-The tables follow the recommended QAML ranking. The original total uses the published challenge rules. The review total uses the same attack and QNN defense points and applies the QNN defense formula to QCNN using QCNN’s own baseline. Each total counts a team’s best eligible result per scenario. Group 9 submitted one scenario and was the sole ranked US–Canada team.
+Groups are ranked by review total. The original total uses the published challenge rules. The review total uses the same attack and QNN defense points and applies the QNN defense formula to QCNN using QCNN’s own baseline. Each total counts a team’s best eligible result per scenario.
 
 **Materials and submissions open: 11 November 2026.** Challenge day: Friday, **13 November**,
 in GST for MENA and ET for US–Canada. See the [event schedule](https://github.com/walid-mk/csaw-quantum-challenges-2026/blob/main/docs/schedule.md)
@@ -73,3 +66,20 @@ separately for each model, objective and run. See [access instructions](docs/bla
 Keep solutions and feedback private until both regions finish. Never put tokens
 in commits, notebook output or issues. Ask for help through your private group
 repository or the event's support channel.
+
+## License
+
+Original code, documentation, circuit descriptions and organizer-created model
+artifacts in this repository are provided under the [MIT License](LICENSE).
+You may use, modify and redistribute these materials under its terms.
+
+Road Signs data retains its separate **CC0 1.0** terms; see
+[data attribution](kit/DATA_ATTRIBUTION.md). Third-party software and material
+retain their own licenses and attribution requirements; see the
+[dependency and source notices](kit/NOTICE.md).
+
+The MIT grant supersedes the statements in the original `kit/NOTICE.md` that
+no open-source license was selected for organizer material. That historical
+notice remains unchanged to preserve the released kit's verification hashes.
+The license does not grant rights to third-party material beyond its own terms
+or change competition scoring, submission rules or access to the prediction service.
