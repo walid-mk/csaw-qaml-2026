@@ -6,6 +6,29 @@ Welcome! Explore how small image changes affect quantum classifiers and develop
 a defense that improves robustness while retaining clean-image performance.
 You will use the provided Road Signs images and eight-qubit, noiseless models.
 
+## 🏆 QAML challenge leaderboard
+
+These regional standings cover the **Quantum Adversarial Example Challenge** only. The judges selected the **overall CSAW QSec winning teams** based on their scores across all challenges and their final presentation.
+
+### 🌍 MENA
+
+| QAML rank | Team | Review total / 1,100 | Original total / 1,100 |
+|:---|:---|---:|---:|
+| 🥇 1 | **Group 5** | **923.88** | 875.91 |
+| 🥈 2 | **Group 2** | **915.89** | 889.30 |
+| 🥉 3 | **Group 7** | **882.27** | 843.35 |
+| 4 | Group 1 | 782.58 | 782.58 |
+| 5 | Group 6 | 589.13 | 589.13 |
+| 6 | Group 4 | 513.85 | 513.85 |
+
+### 🌎 US–Canada
+
+| QAML rank | Team | Review total / 1,100 | Original total / 1,100 |
+|:---|:---|---:|---:|
+| 🥇 1 | **Group 9** | **125.00** | 125.00 |
+
+The tables follow the recommended QAML ranking. The original total uses the published challenge rules. The review total uses the same attack and QNN defense points and applies the QNN defense formula to QCNN using QCNN’s own baseline. Each total counts a team’s best eligible result per scenario. Group 9 submitted one scenario and was the sole ranked US–Canada team.
+
 **Materials and submissions open: 11 November 2026.** Challenge day: Friday, **13 November**,
 in GST for MENA and ET for US–Canada. See the [event schedule](https://github.com/walid-mk/csaw-quantum-challenges-2026/blob/main/docs/schedule.md)
 for your regional times. **Submission cutoff: Friday, 13 November, 6:00 PM GST for MENA and
